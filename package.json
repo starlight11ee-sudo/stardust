@@ -1,0 +1,9 @@
+{
+  "name": "railpanel-compact",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Compact four-file Railway deployment for RailPanel",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node app.js" }
+}
