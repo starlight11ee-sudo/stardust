@@ -1,5 +1,5 @@
 #!/bin/sh
-UUID="6a20d9a0-9995-4b12-8cf6-f14ec3a76287"
+UUID="e99f4ed8-ce16-40fe-9459-64d38e79f0ae"
 WSPATH="/vless"
 PORT=${PORT:-8080}
 DOMAIN=${RAILWAY_PUBLIC_DOMAIN:-your-app.up.railway.app}
